@@ -4,6 +4,8 @@
 
 *[ssh伺服器](n1.md)
 
+*[編輯介面](e1.md)
+
 *[http伺服器](n2.md)
 
 *[virtualbox & vmware](n3.md)
