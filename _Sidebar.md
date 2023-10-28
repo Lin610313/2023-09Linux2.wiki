@@ -1,0 +1,15 @@
+# Linux2筆記
+
+*[ssh伺服器](n1.md)
+
+*[http伺服器](n2.md)
+
+*[virtualbox & vmware](n3.md)
+
+*[putty連線](n4.md)
+
+*[無密碼登入*10*](t1.md)
+
+*[更改port](n5.md)
+
+*[基本檢查](n6.md)
