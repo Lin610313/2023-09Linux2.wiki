@@ -1,5 +1,7 @@
 # Linux2筆記
 
+*[基本指令](i1.md)
+
 *[更改主機名稱hostname](w1.md)
 
 *[ssh伺服器](n1.md)
