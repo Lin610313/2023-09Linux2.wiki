@@ -10,7 +10,7 @@
 
 *[virtualbox & vmware](n3.md)
 
-*[Putty & winSCP](n7.md)
+*[Putty & winSCP](n2.md)
 
 *[putty連線問題](n4.md)
 
@@ -18,6 +18,6 @@
 
 *[更改port](n5.md)
 
-*[http伺服器](n2.md)
+*[http伺服器](n7.md)
 
 *[基本檢查](n6.md)
