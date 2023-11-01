@@ -10,7 +10,7 @@
 
 *[virtualbox & vmware](n3.md)
 
-*[Putty & winSCP](n2.md)
+*[Putty & winSCP](n7.md)
 
 *[putty連線問題](n4.md)
 
