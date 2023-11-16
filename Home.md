@@ -26,7 +26,7 @@
 
 *[基本檢查](n6.md)
 
-*[NFS](n10.md)
+*[NFS(Network Firewall System)客戶端伺服器端模型 (10)](n10.md)
 
 *[期中筆記10](t2.md)
 
