@@ -28,6 +28,8 @@
 
 *[NFS(Network Firewall System)客戶端伺服器端模型 (10)](n10.md)
 
+*[SAMBA 10](n11.md)
+
 *[期中筆記10](t2.md)
 
 *[期中筆記11](t3.md)
