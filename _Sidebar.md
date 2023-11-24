@@ -14,7 +14,7 @@
 
 *[putty連線問題](n4.md)
 
-*[無密碼登入*10*](t1.md)
+*[無密碼登入 **10*](t1.md)
 
 *[更改port](n5.md)
 
@@ -26,9 +26,9 @@
 
 *[基本檢查](n6.md)
 
-*[w5 NFS(Network Firewall System)客戶端伺服器端模型 (10)](n10.md)
+*[w5 NFS(Network Firewall System)客戶端伺服器端模型 (**10)](n10.md)
 
-*[w6 SAMBA 10](n11.md)
+*[w6 SAMBA **10](n11.md)
 
 *[w7 用ipv6架一個網頁伺服器](n12.md)
 
@@ -41,4 +41,4 @@
 *[W9 期中筆記12](t4.md)
 
 
-*[w11 shell 腳本](15.md)
+*[w11 shell 腳本 NetworkManager **10](15.md)
