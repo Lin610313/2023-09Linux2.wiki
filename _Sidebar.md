@@ -40,5 +40,6 @@
 
 *[W9 期中筆記12](t4.md)
 
+*[W10 VPN SERVER](n14.md)
 
 *[w11 shell 腳本 NetworkManager **10](15.md)
