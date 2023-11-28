@@ -44,4 +44,4 @@
 
 *[w11 shell 腳本 NetworkManager **10](15.md)
 
-*[w12 ](n16.md)
+*[w12  Linux 系統中自行建立一個網路伺服器，並設定讓 Systemd 自動啟動與管理伺服器的運作 **10](n16.md)
